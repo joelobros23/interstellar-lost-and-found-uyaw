@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Sightings | VoidRecover Registry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-text {
+            text-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="p-6 glass-panel flex flex-col md:flex-row justify-between items-center sticky top-0 z-50 border-b border-cyan-900/30">
+        <div class="flex items-center space-x-2 mb-4 md:mb-0">
+            <div class="w-8 h-8 bg-gradient-to-tr from-cyan-500 to-purple-600 rounded-full animate-pulse"></div>
+            <span class="text-2xl font-black tracking-tighter glow-text">VOIDRECOVER</span>
+        </div>
+        <ul class="flex space-x-8 font-medium uppercase tracking-widest text-xs">
+            <li><a href="index.html" class="hover:text-cyan-400 transition-colors duration-300">Home</a></li>
+            <li><a href="report-loss.html" class="hover:text-cyan-400 transition-colors duration-300">Report Loss</a></li>
+            <li><a href="sightings.html" class="text-cyan-400 border-b border-cyan-400">Sightings</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="py-16 px-6 max-w-7xl mx-auto text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 bg-gradient-to-r from-cyan-300 via-blue-500 to-purple-600 bg-clip-text text-transparent">
+            Anomalous Sightings Feed
+        </h1>
+        <p class="text-slate-400 max-w-2xl mx-auto text-lg">
+            Real-time telemetry data of objects detected in non-standard space-time coordinates. 
+            If you recognize an item, initiate a retrieval claim immediately.
+        </p>
+    </header>
+
+    <!-- Filter Bar -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+        <div class="glass-panel p-4 rounded-xl flex flex-wrap gap-4 items-center justify-between">
+            <div class="flex gap-4">
+                <button class="px-4 py-2 bg-cyan-600/20 border border-cyan-500/50 rounded-lg text-sm hover:bg-cyan-600/40 transition">All Sectors</button>
+                <button class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm hover:border-cyan-500 transition">Black Hole Margins</button>
+                <button class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm hover:border-cyan-500 transition">Wormhole Exits</button>
+            </div>
+            <div class="text-sm text-cyan-400 font-mono animate-pulse">
+                [ SCANNING FOR NEW SIGNATURES... ]
+            </div>
+        </div>
+    </section>
+
+    <!-- Sightings Grid -->
+    <main class="max-w-7xl mx-auto px-6 pb-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Sighting 1 -->
+            <div class="glass-panel rounded-2xl overflow-hidden group hover:border-cyan-500/50 transition-all duration-500">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/30616137/pexels-photo-30616137.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cosmic Shard" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 right-4 bg-red-600 text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">High Velocity</div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Orion-Class Hubcap</h3>
+                        <span class="text-xs font-mono text-cyan-400">ID: #8829-X</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4">Spotted drifting near the accretion disk of Cygnus X-1. Structural integrity appears maintained despite gravitational shear.</p>
+                    <div class="border-t border-slate-800 pt-4 flex justify-between items-center text-xs">
+                        <div>
+                            <span class="block text-slate-500 uppercase">Last Seen</span>
+                            <span class="text-slate-200">2.4 LY from Sol</span>
+                        </div>
+                        <button class="px-4 py-2 bg-white text-black font-bold rounded-md hover:bg-cyan-400 transition">CLAIM ITEM</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sighting 2 -->
+            <div class="glass-panel rounded-2xl overflow-hidden group hover:border-cyan-500/50 transition-all duration-500">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/30616136/pexels-photo-30616136.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Neural Link" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 right-4 bg-cyan-600 text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Stable Drift</div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Quantum Processor Rack</h3>
+                        <span class="text-xs font-mono text-cyan-400">ID: #V-4410</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4">Recovered data suggests this unit exited a wormhole in the Andromeda outskirts 40 minutes ago (local time).</p>
+                    <div class="border-t border-slate-800 pt-4 flex justify-between items-center text-xs">
+                        <div>
+                            <span class="block text-slate-500 uppercase">Last Seen</span>
+                            <span class="text-slate-200">Andromeda Sector 7</span>
+                        </div>
+                        <button class="px-4 py-2 bg-white text-black font-bold rounded-md hover:bg-cyan-400 transition">CLAIM ITEM</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sighting 3 -->
+            <div class="glass-panel rounded-2xl overflow-hidden group hover:border-cyan-500/50 transition-all duration-500">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/16002199/pexels-photo-16002199.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Void Object" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 right-4 bg-purple-600 text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Anomaly Detected</div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Titanium Flight Log</h3>
+                        <span class="text-xs font-mono text-cyan-400">ID: #LOG-001</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4">Highly reflective surface detected in the shadow of a rogue gas giant. Visual confirmation pending drone approach.</p>
+                    <div class="border-t border-slate-800 pt-4 flex justify-between items-center text-xs">
+                        <div>
+                            <span class="block text-slate-500 uppercase">Last Seen</span>
+                            <span class="text-slate-200">Dark Matter Nebula</span>
+                        </div>
+                        <button class="px-4 py-2 bg-white text-black font-bold rounded-md hover:bg-cyan-400 transition">CLAIM ITEM</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sighting 4 -->
+            <div class="glass-panel rounded-2xl overflow-hidden group hover:border-cyan-500/50 transition-all duration-500">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/17922504/pexels-photo-17922504.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Celestial Drift" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 right-4 bg-yellow-600 text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Temporal Lag</div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Personal Stasis Pod</h3>
+                        <span class="text-xs font-mono text-cyan-400">ID: #POD-77</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4">Faint distress beacon detected. Subject is experiencing 1:400 time dilation relative to Earth Standard.</p>
+                    <div class="border-t border-slate-800 pt-4 flex justify-between items-center text-xs">
+                        <div>
+                            <span class="block text-slate-500 uppercase">Last Seen</span>
+                            <span class="text-slate-200">Inner Event Horizon</span>
+                        </div>
+                        <button class="px-4 py-2 bg-white text-black font-bold rounded-md hover:bg-cyan-400 transition">CLAIM ITEM</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sighting 5 -->
+            <div class="glass-panel rounded-2xl overflow-hidden group hover:border-cyan-500/50 transition-all duration-500">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/30616133/pexels-photo-30616133.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Tech Fragment" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 right-4 bg-green-600 text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Intact</div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Solar Sail Fragment</h3>
+                        <span class="text-xs font-mono text-cyan-400">ID: #SAIL-X</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4">Ultra-thin material drifting through a light-speed corridor. Thermal readings indicate recent atmospheric friction.</p>
+                    <div class="border-t border-slate-800 pt-4 flex justify-between items-center text-xs">
+                        <div>
+                            <span class="block text-slate-500 uppercase">Last Seen</span>
+                            <span class="text-slate-200">Warp Corridor B-12</span>
+                        </div>
+                        <button class="px-4 py-2 bg-white text-black font-bold rounded-md hover:bg-cyan-400 transition">CLAIM ITEM</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sighting 6 -->
+            <div class="glass-panel rounded-2xl overflow-hidden group hover:border-cyan-500/50 transition-all duration-500">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/19046590/pexels-photo-19046590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Nebula Object" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 right-4 bg-blue-600 text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Signal Locked</div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold">Luxury Cabin Trunk</h3>
+                        <span class="text-xs font-mono text-cyan-400">ID: #L-990</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-4">Antique storage unit from the era of early Mars colonization. Emitting a weak legacy radio ping.</p>
+                    <div class="border-t border-slate-800 pt-4 flex justify-between items-center text-xs">
+                        <div>
+                            <span class="block text-slate-500 uppercase">Last Seen</span>
+                            <span class="text-slate-200">Belt Asteroid 404</span>
+                        </div>
+                        <button class="px-4 py-2 bg-white text-black font-bold rounded-md hover:bg-cyan-400 transition">CLAIM ITEM</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-900 bg-black py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+            <p class="text-slate-500 text-sm">© 2442 VoidRecover Registry. All rights reserved across all dimensions.</p>
+            <div class="flex space-x-6 text-slate-400 text-xs uppercase tracking-widest">
+                <a href="#" class="hover:text-cyan-400">Sub-space Policy</a>
+                <a href="#" class="hover:text-cyan-400">Recovery Fees</a>
+                <a href="#" class="hover:text-cyan-400">Quantum Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
