@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singularity Lost & Found | Interstellar Recovery Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Space+Grotesk:wght@300;500&display=swap');
+        body { font-family: 'Space Grotesk', sans-serif; }
+        h1, h2, h3, .nav-font { font-family: 'Orbitron', sans-serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.pexels.com/photos/19046590/pexels-photo-19046590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+    <nav class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-indigo-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-indigo-400 font-bold text-xl tracking-widest nav-font">SINGULARITY</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-white px-3 py-2 rounded-md text-sm font-medium border-b-2 border-indigo-500">Home</a>
+                        <a href="report-loss.html" class="text-slate-300 hover:text-indigo-400 px-3 py-2 rounded-md text-sm font-medium transition">Report Loss</a>
+                        <a href="sightings.html" class="text-slate-300 hover:text-indigo-400 px-3 py-2 rounded-md text-sm font-medium transition">Registry Sightings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-[80vh] flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400">LOST IN THE VOID?</h1>
+            <p class="text-xl md:text-2xl mb-8 text-slate-300 leading-relaxed">The premier digital registry for items displaced by wormholes, black holes, and light-speed temporal shifts.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="report-loss.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-4 rounded-full font-bold transition transform hover:scale-105">File Recovery Claim</a>
+                <a href="sightings.html" class="bg-transparent border-2 border-slate-500 hover:border-indigo-400 text-white px-8 py-4 rounded-full font-bold transition">Search the Registry</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-20 px-4 sm:px-6 lg:px-8">
+        <section class="grid md:grid-cols-3 gap-12 mb-24">
+            <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 hover:border-indigo-500/50 transition">
+                <div class="text-indigo-500 mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Temporal Tracking</h3>
+                <p class="text-slate-400">We synchronize registry data across multiple time-streams to ensure your lost items are tracked even if they haven't existed yet.</p>
+            </div>
+            <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 hover:border-indigo-500/50 transition">
+                <div class="text-indigo-500 mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Singularity Retrieval</h3>
+                <p class="text-slate-400">Proprietary quantum-mesh technology allows us to monitor the event horizon of known black holes for discarded matter.</p>
+            </div>
+            <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 hover:border-indigo-500/50 transition">
+                <div class="text-indigo-500 mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Galactic Coverage</h3>
+                <p class="text-slate-400">With beacons in 42 sectors, our recovery network spans the observable universe and three unobservable dimensions.</p>
+            </div>
+        </section>
+
+        <section class="bg-indigo-900/20 rounded-3xl overflow-hidden flex flex-col lg:flex-row">
+            <div class="lg:w-1/2 p-12 flex flex-col justify-center">
+                <h2 class="text-3xl font-bold mb-6">Recent Anomaly Retrieval</h2>
+                <p class="text-slate-300 mb-6 italic">"A shipment of Cryo-Orbs vanished during a warp jump near the Andromeda border. Singularity located them 3,000 years in the past before they were even manufactured. Simply incredible."</p>
+                <p class="text-indigo-400 font-bold">— Captain Kaelen Varr, Deep Space Logistics</p>
+            </div>
+            <div class="lg:w-1/2">
+                <img src="https://images.pexels.com/photos/17922504/pexels-photo-17922504.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Space Anomaly" class="h-full w-full object-cover">
+            </div>
+        </section>
+
+        <section class="mt-24 text-center">
+            <h2 class="text-4xl font-bold mb-12">Universal Statistics</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <p class="text-4xl font-bold text-indigo-500">12.4k</p>
+                    <p class="text-slate-400">Items Cataloged</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold text-indigo-500">89%</p>
+                    <p class="text-slate-400">Recovery Rate</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold text-indigo-500">4.2ly</p>
+                    <p class="text-slate-400">Max Search Radius</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold text-indigo-500">0.0s</p>
+                    <p class="text-slate-400">Lag Time</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-32 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="relative rounded-2xl overflow-hidden h-64 group">
+                <img src="https://images.pexels.com/photos/16002199/pexels-photo-16002199.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-8 flex flex-col justify-end">
+                    <h3 class="text-2xl font-bold">Wormhole Physics</h3>
+                    <p class="text-slate-300">Learn how we extract items from unstable tunnels.</p>
+                </div>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden h-64 group">
+                <img src="https://images.pexels.com/photos/6138036/pexels-photo-6138036.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-8 flex flex-col justify-end">
+                    <h3 class="text-2xl font-bold">Black Hole Registry</h3>
+                    <p class="text-slate-300">The first public database of items near Sagittarius A*.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-slate-500 mb-4">&copy; 2124 Singularity Registry & Recovery. All rights reserved across all dimensions.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="index.html" class="text-slate-400 hover:text-white">Home</a>
+                <a href="report-loss.html" class="text-slate-400 hover:text-white">Report</a>
+                <a href="sightings.html" class="text-slate-400 hover:text-white">Sightings</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
