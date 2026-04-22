@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Spacetime Loss | Event Horizon Registry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 min-h-screen font-sans">
+
+    <nav class="sticky top-0 z-50 bg-slate-900/90 border-b border-cyan-900/50 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-cyan-500 rounded-full animate-pulse"></div>
+                    <span class="text-xl font-bold tracking-tighter text-white">VOIDLINK</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="hover:text-cyan-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="report-loss.html" class="text-cyan-400 border-b-2 border-cyan-400 px-3 py-2 text-sm font-medium">Report Loss</a>
+                        <a href="sightings.html" class="hover:text-cyan-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Recent Sightings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="mb-10 text-center">
+                <h1 class="text-4xl font-extrabold text-white mb-4 tracking-tight">File a Disappearance Report</h1>
+                <p class="text-slate-400 text-lg">Logged items are immediately broadcast across the inter-dimensional recovery network.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <form action="#" class="glass-panel p-8 rounded-2xl shadow-2xl space-y-6">
+                        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                            <div>
+                                <label class="block text-sm font-medium text-cyan-400 mb-2">Item Name / ID</label>
+                                <input type="text" placeholder="e.g. Chrono-Watch Mark IV" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-cyan-400 mb-2">Anomaly Type</label>
+                                <select class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white">
+                                    <option>Wormhole Drift</option>
+                                    <option>Black Hole Event Horizon</option>
+                                    <option>FTL Shearing</option>
+                                    <option>Quantum Tunneling Error</option>
+                                    <option>Unexplained Vanishing</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-cyan-400 mb-2">Last Known Spacetime Coordinates</label>
+                            <input type="text" placeholder="Sector 7G // T+ 4.552.11.0" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-cyan-400 mb-2">Item Description & Cargo Specs</label>
+                            <textarea rows="4" placeholder="Describe unique temporal signatures or physical markings..." class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyan-500 text-white"></textarea>
+                        </div>
+
+                        <div class="pt-4">
+                            <button type="submit" class="w-full bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-4 px-6 rounded-xl transition-all transform hover:scale-[1.02] active:scale-95 shadow-lg shadow-cyan-900/20">
+                                Transmit Report to Registry
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="glass-panel p-6 rounded-2xl">
+                        <h3 class="text-white font-semibold mb-3 flex items-center gap-2">
+                            <span class="w-2 h-2 bg-yellow-500 rounded-full"></span>
+                            Registry Advice
+                        </h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Items lost near Event Horizons may appear older or newer than when they were lost due to time dilation. Please specify the "Relative Local Time" of the loss.
+                        </p>
+                    </div>
+
+                    <div class="rounded-2xl overflow-hidden border border-slate-800">
+                        <img src="https://images.pexels.com/photos/17922504/pexels-photo-17922504.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cosmic Anomaly" class="w-full h-48 object-cover">
+                        <div class="p-4 bg-slate-900/50">
+                            <p class="text-xs text-cyan-500 uppercase tracking-widest font-bold">Live Scan</p>
+                            <p class="text-sm text-slate-300">Anomaly detected in Sagittarius A* vicinity.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel p-6 rounded-2xl border-l-4 border-l-cyan-500">
+                        <h4 class="text-white text-sm font-bold uppercase mb-2">Recovery Probability</h4>
+                        <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+                            <div class="bg-cyan-500 h-full w-[12%]"></div>
+                        </div>
+                        <p class="mt-2 text-xs text-slate-500">Current network recovery rate: 12.4%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-20 border-t border-slate-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-slate-500 text-sm">© 2245 VoidLink Recovery Systems. No guarantees for items crossing the Cauchy horizon.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
